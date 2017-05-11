@@ -241,91 +241,37 @@
 <td align="left">5-HT</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>simple-chemical</code></td>
-<td align="left">An increased 5-HT responsiveness has also been demonstrated for other serotonin</td>
+<td align="left">An increased 5-HT responsiveness has also been demonstrated for other serotonin receptors than 5-HT 1A and in other projection areas than hippocampus.</td>
 </tr>
 <tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">receptors than 5-HT 1A and in other projection areas than hippocampus.</td>
-</tr>
-<tr class="odd">
 <td align="left">niacin</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>simple-chemical</code></td>
-<td align="left">Some 18.2% of the niacin subjects indicated that they found niacin to be intolerable</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">and would never take it again.</td>
+<td align="left">Some 18.2% of the niacin subjects indicated that they found niacin to be intolerable and would never take it again.</td>
 </tr>
 <tr class="odd">
 <td align="left">Hh</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>simple-chemical</code></td>
-<td align="left">Our finding that, in endothelial cells in Matrigel IP mRNA levels decrease while</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">HPtc-1 levels increase demonstrates that a mechanism other than Hh signaling</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">can modulate the expression of these Hh target genes.</td>
+<td align="left">Our finding that, in endothelial cells in Matrigel IP mRNA levels decrease while HPtc-1 levels increase demonstrates that a mechanism other than Hh signaling can modulate the expression of these Hh target genes.</td>
 </tr>
 <tr class="even">
 <td align="left">HIV-1</td>
 <td align="center"><code>species</code></td>
 <td align="center"><code>site</code></td>
-<td align="left">The major co-receptors required for entry of HIV-1 are the chemokine receptor molecules</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">CCR-5 ( R5 HIV-1 isolates ) and CXCR-4 ( X4 HIV-1 isolates ) , which are used by</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">monocytes and macrophage- tropic and T-cell tropic HIV-1 viruses, respectively.</td>
+<td align="left">The major co-receptors required for entry of HIV-1 are the chemokine receptor molecules CCR-5 ( R5 HIV-1 isolates ) and CXCR-4 ( X4 HIV-1 isolates ) , which are used by monocytes and macrophage- tropic and T-cell tropic HIV-1 viruses, respectively. </td>
 </tr>
 <tr class="odd">
 <td align="left">HT</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>cellline</code></td>
-<td align="left">Using HT prevalence data from the NHAHES III study , an estimated lambda S value is</td>
+<td align="left">Using HT prevalence data from the NHAHES III study , an estimated lambda S value is about 28 for HT .</td>
 </tr>
 <tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">about 28 for HT .</td>
-</tr>
-<tr class="odd">
 <td align="left">Sec</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>cellline</code></td>
-<td align="left">The five Campylobacter strains analyzed in this study have the Sec dependent and Sec</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">independent ( twin-arginine translocation ‘ TAT ’ ) protein export pathways for the</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">secretion of proteins across the inner and periplasmic membrane .</td>
+<td align="left">The five Campylobacter strains analyzed in this study have the Sec dependent and Sec independent ( twin-arginine translocation ‘ TAT ’ ) protein export pathways for the secretion of proteins across the inner and periplasmic membrane .</td>
 </tr>
 </tbody>
 </table>
