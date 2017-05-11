@@ -292,79 +292,31 @@
 <td align="left">histone</td>
 <td align="center"><code>acetylation</code></td>
 <td align="center"><code>methylation</code></td>
-<td align="left">Trichostatin A ( TSA ) and 5-aza-deoxy-cytadine ( 5-aza-dC ) have been found to</td>
+<td align="left">Trichostatin A ( TSA ) and 5-aza-deoxy-cytadine ( 5-aza-dC ) have been found to increase histone acetylation and decrease DNA methylation , respectively .</td>
 </tr>
 <tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">increase histone acetylation and decrease DNA methylation , respectively .</td>
-</tr>
-<tr class="odd">
 <td align="left">ADP</td>
 <td align="center"><code>acetylation</code></td>
 <td align="center"><code>methylation</code></td>
-<td align="left">The physical characteristics of the histones are precisely regulated in the cell by</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">an elaborate network of post-translational modifications that include</td>
+<td align="left">The physical characteristics of the histones are precisely regulated in the cell by an elaborate network of post-translational modifications that include acetylation , methylation , phosphorylation , ubiquitination and ADP ribosylation .</td>
 </tr>
 <tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">acetylation , methylation , phosphorylation , ubiquitination and ADP ribosylation .</td>
-</tr>
-<tr class="even">
 <td align="left">H3</td>
 <td align="center"><code>acetylation</code></td>
 <td align="center"><code>methylation</code></td>
-<td align="left">Our ChIP analysis of the inactive X at the SYBL1 locus in an ICF female ( PT3 ) also</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">showed normal histone H3 hypoacetylation and K4 H3 hypomethylation in spite of</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">the very low levels of DNA methylation in this CpG island region .</td>
+<td align="left">Our ChIP analysis of the inactive X at the SYBL1 locus in an ICF female ( PT3 ) also showed normal histone H3 hypoacetylation and K4 H3 hypomethylation in spite of the very low levels of DNA methylation in this CpG island region .</td>
 </tr>
 <tr class="odd">
 <td align="left">Foxo3a</td>
 <td align="center"><code>phosphorylation</code></td>
 <td align="center"><code>translocation</code></td>
-<td align="left">In conditions in which the PI3K and Akt survival and growth pathway is</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">activated , Foxo3a is phosphorylated by Akt and exported</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">to the cytoplasm where it is sequestrated by the 14-3-3 protein .</td>
+<td align="left">In conditions in which the PI3K and Akt survival and growth pathway is activated , Foxo3a is phosphorylated by Akt and exported to the cytoplasm where it is sequestrated by the 14-3-3 protein .</td>
 </tr>
 <tr class="even">
 <td align="left">Ik-B</td>
 <td align="center"><code>phosphorylation</code></td>
 <td align="center"><code>ubiquitination</code></td>
-<td align="left">Upon activation by cytokines , Ik-B is phosphorylated , dissociates from the</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">NF-kB , and is subsequently ubiquitinated and degraded .</td>
+<td align="left">Upon activation by cytokines , Ik-B is phosphorylated , dissociates from the NF-kB , and is subsequently ubiquitinated and degraded .</td>
 </tr>
 </tbody>
 </table>
@@ -385,85 +337,31 @@
 <td align="left">Tat</td>
 <td align="center"><code>acetylation</code></td>
 <td align="center"><code>deacetylation</code></td>
-<td align="left">Future efforts will analyze in additional molecular detail the role of Tat</td>
+<td align="left">Future efforts will analyze in additional molecular detail the role of Tat acetylation and deacetylation in HIV transcription and replication .</td>
 </tr>
 <tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">acetylation and deacetylation in HIV transcription and replication .</td>
-</tr>
-<tr class="odd">
 <td align="left">AR</td>
 <td align="center"><code>acetylation</code></td>
 <td align="center"><code>deacetylation</code></td>
-<td align="left">We have previously shown Tip60 co-associates with HDAC1 upon the</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">active PSA promoter directly acetylates the AR and attenuates</td>
+<td align="left">We have previously shown Tip60 co-associates with HDAC1 upon the active PSA promoter directly acetylates the AR and attenuates HDAC1 mediated AR deacetylation .</td>
 </tr>
 <tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">HDAC1 mediated AR deacetylation .</td>
-</tr>
-<tr class="even">
 <td align="left">IRS-1</td>
 <td align="center"><code>acetylation</code></td>
 <td align="center"><code>deacetylation</code></td>
-<td align="left">Indeed , the acetyl transferase Tip60 has been reported to bind to the</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">PH domain of IRS-1 , suggesting the IRS-1 could be acetylated and</td>
+<td align="left">Indeed , the acetyl transferase Tip60 has been reported to bind to the PH domain of IRS-1 , suggesting the IRS-1 could be acetylated and deacetylated under different conditions .</td>
 </tr>
 <tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">deacetylated under different conditions .</td>
-</tr>
-<tr class="odd">
 <td align="left">MAGEA1</td>
 <td align="center"><code>methylation</code></td>
 <td align="center"><code>demethylation</code></td>
-<td align="left">The MAGEA1 gene was fully hypermethylated in all four cases of the</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">normal liver tissues but significantly demethylated in HCC tissues</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">( 21/28 , 75 % ) .</td>
+<td align="left">The MAGEA1 gene was fully hypermethylated in all four cases of the normal liver tissues but significantly demethylated in HCC tissues ( 21/28 , 75 % ) .</td>
 </tr>
 <tr class="even">
 <td align="left">apyrase</td>
 <td align="center"><code>glycosylation</code></td>
 <td align="center"><code>deglycosylation</code></td>
-<td align="left">Essentially , glycosylation and deglycosylation of the ecto</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">apyrase ( HB6 ) monomer and the consequences for homodimer formation</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">have been regarded as an on-off switch for ecto nucleotidase activity .</td>
+<td align="left">Essentially , glycosylation and deglycosylation of the ecto apyrase ( HB6 ) monomer and the consequences for homodimer formation have been regarded as an on-off switch for ecto nucleotidase activity .</td>
 </tr>
 </tbody>
 </table>
