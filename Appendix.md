@@ -1,7 +1,7 @@
 <h1 id="appendix" class="unnumbered">Appendix</h1>
 <h2 id="property-axioms" class="unnumbered">Property Axioms</h2>
 <table>
-<caption>Entity Mention Axioms (Abstract Syntax)</caption>
+<caption>Table 1: Entity Mention Axioms (Abstract Syntax)</caption>
 <thead>
 <tr class="header">
 <th align="left"><em>label</em>(<strong>EntityMention, Label</strong>)</th>
@@ -31,9 +31,9 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:EnMAxioms]</p>
+<!-- <p>[Table:EnMAxioms]</p> -->
 <table>
-<caption>Event Mention Axioms (Abstract Syntax)</caption>
+<caption>Table 2: Event Mention Axioms (Abstract Syntax)</caption>
 <thead>
 <tr class="header">
 <th align="left"><em>label</em> (<strong>EventMention</strong>,<strong>Label</strong>)</th>
