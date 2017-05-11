@@ -185,147 +185,42 @@
 <td align="center"><code>protein</code></td>
 <td align="center"><code>activation</code></td>
 <td align="center"><code>positive-activation</code></td>
-<td align="left">Overall , TA , TDH and SDH expression were low</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">prior to E-15, but increased more then four-fold by</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">E-17.</td>
+<td align="left">Overall , TA , TDH and SDH expression were low prior to E-15, but increased more then four-fold by E-17.</td>
 </tr>
 <tr class="even">
 <td align="left">KO</td>
 <td align="center"><code>simple-chemical</code></td>
 <td align="center"><code>activation</code></td>
 <td align="center"><code>negative-activation</code></td>
-<td align="left">Pramipexole treatment lowered V max in WT but not</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">D 3 KO mice ; however , D 3 KO mice had lower</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">V max for [ 3 H ] DA uptake .</td>
+<td align="left">Pramipexole treatment lowered V max in WT but not D 3 KO mice ; however , D 3 KO mice had lower V max for [ 3 H ] DA uptake .</td>
 </tr>
 <tr class="odd">
 <td align="left">cholesterol</td>
 <td align="center"><code>simple-chemical</code></td>
 <td align="center"><code>protein-modification</code></td>
 <td align="center"><code>hydroxylation</code></td>
-<td align="left">The ’ classical ’ pathway begins with the 7alpha</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">hydroxylation of cholesterol and operates entirely in</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">the liver showed normal histone H3 hypoacetylation</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">and K4 H3 hypomethylation in spite of the very low</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">levels of DNA methylation in this CpG island region .</td>
+<td align="left">The ’ classical ’ pathway begins with the 7alpha hydroxylation of cholesterol and operates entirely in the liver showed normal histone H3 hypoacetylation and K4 H3 hypomethylation in spite of the very low levels of DNA methylation in this CpG island region .</td>
 </tr>
 <tr class="even">
 <td align="left">GTP</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>protein-modification</code></td>
 <td align="center"><code>hydrolysis</code></td>
-<td align="left">The tubulins and the actins are filament forming</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">proteins that bind and hydrolyze GTP and ATP</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">, respectively .</td>
+<td align="left">The tubulins and the actins are filament forming proteins that bind and hydrolyze GTP and ATP, respectively .</td>
 </tr>
 <tr class="odd">
 <td align="left">SRE</td>
 <td align="center"><code>family</code></td>
 <td align="center"><code>activation</code></td>
 <td align="center"><code>positive-activation</code></td>
-<td align="left">Nevertheless , c-fos SRE elements with TCF sites are</td>
+<td align="left">Nevertheless , c-fos SRE elements with TCF sites are still activated by MKL1 and myocardin such that there may be additional elements that determine sensitivity to MKL1 activation .</td>
 </tr>
 <tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">still activated by MKL1 and myocardin such that</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">there may be additional elements that determine</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">sensitivity to MKL1 activation .</td>
-</tr>
-<tr class="odd">
 <td align="left">APN</td>
 <td align="center"><code>protein</code></td>
 <td align="center"><code>protein-modification</code></td>
 <td align="center"><code>glycosylation</code></td>
-<td align="left">These results indicate the Cry1Aa-APN interaction</td>
-</tr>
-<tr class="even">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">was specific and that APN glycosylation was not</td>
-</tr>
-<tr class="odd">
-<td align="left"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="center"></td>
-<td align="left">required for Cry1Aa binding .</td>
+<td align="left">These results indicate the Cry1Aa-APN interaction was specific and that APN glycosylation was not required for Cry1Aa binding .</td>
 </tr>
 </tbody>
 </table>
