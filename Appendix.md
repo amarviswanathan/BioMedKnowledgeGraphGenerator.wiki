@@ -81,9 +81,9 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:EvMAxioms]</p>
+<!-- <p>[Table:EvMAxioms]</p> -->
 <table>
-<caption>Passage Axioms (Abstract Syntax)</caption>
+<caption>Table 3: Passage Axioms (Abstract Syntax)</caption>
 <thead>
 <tr class="header">
 <th align="left"><em>hasFrameType</em>(<strong>Passage</strong>, <strong>FrameType</strong>)</th>
@@ -116,9 +116,9 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:PAxioms]</p>
+<!-- <p>[Table:PAxioms]</p> -->
 <table>
-<caption>Sentence Axioms (Abstract Syntax)</caption>
+<caption>Table 4: Sentence Axioms (Abstract Syntax)</caption>
 <thead>
 <tr class="header">
 <th align="left"><em>hasFrameType</em>(<strong>Sentence</strong>, <strong>FrameType</strong>)</th>
@@ -145,9 +145,9 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:SAxioms]</p>
+<!-- <p>[Table:SAxioms]</p> -->
 <table>
-<caption>Context Axioms (Abstract Syntax)</caption>
+<caption>Table 5: Context Axioms (Abstract Syntax)</caption>
 <thead>
 <tr class="header">
 <th align="left"><em>hasFrameType</em>(<strong>Sentence</strong>, <strong>FrameType</strong>)</th>
@@ -165,7 +165,7 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:CAxioms]</p>
+<!-- <p>[Table:CAxioms]</p> -->
 <h2 id="evaluation-results" class="unnumbered">Evaluation Results</h2>
 <p>[h]</p>
 <table>
@@ -622,4 +622,4 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:Reciprocal]</p>
+<!-- <p>[Table:Reciprocal]</p> -->
