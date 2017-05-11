@@ -167,8 +167,9 @@
 </table>
 <!-- <p>[Table:CAxioms]</p> -->
 <h2 id="evaluation-results" class="unnumbered">Evaluation Results</h2>
-<p>[h]</p>
+<!-- <p>[h]</p> -->
 <table>
+<caption>Table 6: Entity-Event Duality Extractions</caption>
 <thead>
 <tr class="header">
 <th align="left"><strong>Label</strong></th>
@@ -328,9 +329,10 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:Duality]</p>
-<p>[h]</p>
+<!-- <p>[Table:Duality]</p> 
+<p>[h]</p>-->
 <table>
+<caption>Table 7: Domain Specific Entity Type Mismatch</caption>
 <thead>
 <tr class="header">
 <th align="left"><strong>Label</strong></th>
@@ -432,9 +434,10 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:EnTM]</p>
-<p>[h]</p>
+<!-- <p>[Table:EnTM]</p>
+<p>[h]</p> -->
 <table>
+<caption>Table 8: Domain Specific Event Subtype Mismatch</caption>
 <thead>
 <tr class="header">
 <th align="left"><strong>Label</strong></th>
@@ -524,9 +527,10 @@
 </tr>
 </tbody>
 </table>
-<p>[Table:EvTM]</p>
-<p>[h]</p>
+<!-- <p>[Table:EvTM]</p>
+<p>[h]</p> -->
 <table>
+<caption>Table 9: Reciprocal Event Inconsistency Examples</caption>
 <thead>
 <tr class="header">
 <th align="left"><strong>Label</strong></th>
